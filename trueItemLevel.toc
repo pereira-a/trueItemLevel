@@ -1,8 +1,8 @@
-## Interface: 120105
-## Interface-Retail: 120105
+## Interface: 120107
+## Interface-Retail: 120107
 ## Title: True Item Level
 ## Notes: A minimal World of Warcraft retail addon that displays an inspected player's average equipped item level. 
-## Version: 1.0.3
+## Version: 1.0.4
 ## Author: pereira-a
 ## X-Curse-Project-ID: 1483902
 
